@@ -1,0 +1,11 @@
+import sys
+if len(sys.argv) != 3:
+    print("Usage: python bank_balance.py <initial_balance> <deposit_amount>")
+    sys.exit(1)
+initial_balance = float(sys.argv[1])
+deposit = float(sys.argv[2])
+updated_balance = initial_balance + deposit
+
+print("Initial Balance:", initial_balance)
+print("Deposit Amount:", deposit)
+print("Updated Balance:", updated_balance)
